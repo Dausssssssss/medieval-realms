@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "medieval_realms:block/royal_ruby_block"
+  }
+}

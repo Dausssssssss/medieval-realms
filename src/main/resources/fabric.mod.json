@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "medieval_realms",
+  "version": "${version}",
+  "name": "Medieval Realms",
+  "description": "Mod bertema abad pertengahan: bahan baja dan perak, koin kastil, serta blok benteng untuk membangun kastil.",
+  "authors": [
+    "Pemain"
+  ],
+  "license": "All-Rights-Reserved",
+  "icon": "assets/medieval_realms/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.medievalrealms.MedievalRealms"
+    ],
+    "client": [
+      "com.medievalrealms.client.MedievalRealmsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

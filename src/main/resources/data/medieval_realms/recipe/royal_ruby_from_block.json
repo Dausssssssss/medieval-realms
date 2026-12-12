@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "medieval_realms:royal_ruby_block"
+  ],
+  "result": {
+    "id": "medieval_realms:royal_ruby",
+    "count": 9
+  }
+}

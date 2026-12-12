@@ -1,0 +1,16 @@
+{
+  "item.medieval_realms.steel_ingot": "Batang Baja",
+  "item.medieval_realms.silver_ingot": "Batang Perak",
+  "item.medieval_realms.castle_coin": "Koin Kastil",
+  "item.medieval_realms.royal_ruby": "Rubi Kerajaan",
+  "item.medieval_realms.knight_emblem": "Lambang Ksatria",
+  "item.medieval_realms.banner_pole": "Tiang Panji",
+  "block.medieval_realms.castle_stone": "Batu Kastil",
+  "block.medieval_realms.castle_bricks": "Bata Kastil",
+  "block.medieval_realms.dark_castle_bricks": "Bata Kastil Gelap",
+  "block.medieval_realms.steel_block": "Blok Baja",
+  "block.medieval_realms.silver_block": "Blok Perak",
+  "block.medieval_realms.royal_ruby_block": "Blok Rubi Kerajaan",
+  "block.medieval_realms.oak_beam": "Balok Kayu Ek",
+  "block.medieval_realms.thatch_block": "Blok Jerami"
+}
